@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ev_background">#0B1416</color>
+    <color name="ev_surface">#122326</color>
+    <color name="ev_cyan">#22D3EE</color>
+    <color name="ev_cyan_dim">#0E7490</color>
+    <color name="ev_text_primary">#E6F1F3</color>
+    <color name="ev_text_secondary">#7C9CA6</color>
+    <color name="ev_error">#F87171</color>
+</resources>

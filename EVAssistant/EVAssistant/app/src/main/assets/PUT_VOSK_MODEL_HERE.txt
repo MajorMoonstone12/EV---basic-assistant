@@ -1,0 +1,6 @@
+Download vosk-model-small-en-us-0.15 from https://alphacephei.com/vosk/models
+Extract it and rename the folder to exactly: vosk-model-small-en-us
+Place that folder right here, next to this file, so the path is:
+  app/src/main/assets/vosk-model-small-en-us/
+
+Then delete this placeholder file.
